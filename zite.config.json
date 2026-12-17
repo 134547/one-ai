@@ -1,0 +1,39 @@
+{
+  "id": "3knurjg3df",
+  "accessMode": "external",
+  "seoSettings": {
+    "title": "ONE AI — Your AI. Your Friend. Your Everything.",
+    "description": "ONE AI: chat, study, research, create and write — all in one AI companion.",
+    "thumbnailUrl": "https://images.fillout.com/orgid-921176/flowpublicid-3knurjg3df/widgetid-default/vfB7JBarZKdDn1L6W5yNDY/pasted-image-1794375523143-5hyiean6.png",
+    "faviconUrl": "https://images.fillout.com/orgid-921176/flowpublicid-3knurjg3df/widgetid-default/kjsbJ9eDGLFd5tLBZSxgBV/Neon-AI-Robot-ONE-Icon.png"
+  },
+  "envVars": {
+    "ZITE_CEREBRAS_API_KEY": {
+      "description": "Cerebras API key (free) — ultra-fast backup AI"
+    },
+    "ZITE_DEEPSEEK_API_KEY": {
+      "description": "DeepSeek API key"
+    },
+    "ZITE_GEMINI_API_KEY": {
+      "description": "Google Gemini API key"
+    },
+    "ZITE_GROK_API_KEY": {
+      "description": "xAI Grok API key"
+    },
+    "ZITE_GROQ_API_KEY": {
+      "description": "Groq API key (free) — ultra-fast AI replies"
+    },
+    "ZITE_MISTRAL_API_KEY": {
+      "description": "Mistral API key (free tier)"
+    },
+    "ZITE_ONE_API_KEY": {
+      "description": "Your own ONE AI API key — other apps must send it in the x-api-key header"
+    },
+    "ZITE_OPENAI_API_KEY": {
+      "description": "OpenAI API key for ChatGPT chat and image generation"
+    },
+    "ZITE_OPENROUTER_API_KEY": {
+      "description": "OpenRouter API key (free models)"
+    }
+  }
+}
